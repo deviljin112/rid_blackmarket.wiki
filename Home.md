@@ -6,6 +6,8 @@
 * Visit our Discord for direct help or any ESX / FiveM related help
 * ( https://discord.gg/akXEgcF )
 
+* TUTORIAL/Wiki Author: BTNGaming
+
 * Main Author	: D3v
 * Co-Author	: BTNGaming
 * Thanks to	: Crumble
