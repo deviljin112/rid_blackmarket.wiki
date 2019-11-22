@@ -21,7 +21,7 @@
 
 ```Config.Give_ammo = true```
 * If this is set to TRUE it will give 1 normal ammo pack to the player when purchasing a gun. 
-* *THIS IS ONLY FOR ITEM MODE, NOT WEAPON MODE!* 
+* **THIS IS ONLY FOR ITEM MODE, NOT WEAPON MODE!**
 * (Works for Disc-InventoryHud and other custom inventories that turn weapons into Items). 
 * (Requires you to set Config.Item_mode = true)
 
@@ -43,4 +43,5 @@
 
 ```Config.Ammo_amount = 42```
 * Set this number to how much ammo you want a player given when purchasing a black market weapon. 
-* *THIS IS FOR WEAPON MODE, Config.Item_mode MUST be set to FALSE.*
+* **THIS IS FOR WEAPON MODE**
+* Config.Item_mode MUST be set to FALSE.
