@@ -25,3 +25,5 @@ I will show EVERY settings option in here and explain how it works so you can fu
 
 ```Config.Locale = 'en'```
 * Set your Language option here, (br, de, en, es, fi, fr, pl, sv) Or create your own Locale, and set it here.
+* Only 'en' is available by default and at this current time.
+* Feel free to PR any translations!!
