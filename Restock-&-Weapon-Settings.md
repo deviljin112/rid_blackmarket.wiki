@@ -2,18 +2,22 @@
 
 ### Refill Settings
 
-```Config.Refill_stock = true``` - With this set to TRUE, Your stock will refill when server restart/script restart occurs.
+```Config.Refill_stock = true```
+* With this set to TRUE, Your stock will refill when server restart/script restart occurs.
 
 `Config.Pistol_stock` `Config.Shotgun_stock` `Config.Smg_stock` `Config.Rifle_stock` `Config.Sniper_stock` `= math.random(#,#)`
-- Here you can choose the amount of guns to restock if Config.Refill_stock is enabled. You can either use `math.random(#,#)` to generate a random amount between the 2 numbers of your choosing, Or use a static number such as `6` by removing math.random and placing just a single number in its place.
+* Here you can choose the amount of guns to restock if Config.Refill_stock is enabled. You can either use `math.random(#,#)` to generate a random amount between the 2 numbers of your choosing, Or use a static number such as `6` by removing math.random and placing just a single number in its place.
 
 ### Restock Settings
 
-```Config.Timed_restock = true``` - If this is set to true, The weapons will be restocked at a time chosen by you in the next setting below!
+```Config.Timed_restock = true```
+* If this is set to true, The weapons will be restocked at a time chosen by you in the next setting below!
 
-```Config.Hour = 18``` - What hour do you want the RESTOCKING to occur? (24 hour cycle. Ex. 18 = 6PM).
+```Config.Hour = 18```
+* What hour do you want the RESTOCKING to occur? (24 hour cycle. Ex. 18 = 6PM).
 
-```Config.Minute = 00``` - What minute do you want the RESTOCKING to occur? (00-59) (Combined with hour is currently set to 18:00 aka 6:00pm.)
+```Config.Minute = 00```
+* What minute do you want the RESTOCKING to occur? (00-59) (Combined with hour is currently set to 18:00 aka 6:00pm.)
 
 ### Weapon Settings
 
@@ -22,7 +26,7 @@
 `Config.Cat_snipers = 3`
 `Config.Cat_shotgun = 3`
 `Config.Cat_smg = 3`
-- Here you can choose how many weapons are in each category to randomly choose from. (Be sure to make sure the Config.Weapon_restock below this has that many weapons in it)
+* Here you can choose how many weapons are in each category to randomly choose from. (Be sure to make sure the Config.Weapon_restock below this has that many weapons in it)
 
 ```
 Config.Weapon_restock = {
@@ -135,7 +139,7 @@ Config.Weapon_restock = {
 
 }
 ```
-- In this section, You can set various different features.
-* Firstly, "name =" - Add the weapon spawn name of a weapon you want a random chance of stocking in your black market.
-* Second, "price =" - Set the price you want the gun to sell for in the black market.
-* Third, "starting_stock =" - You can set how many of that gun stock. You can use math.random(#,#) to get a RANDOM amount, or change "math.random(#,#)" to a static number like "6" to get exactly 6 if that weapon is chosen.
+* In this section, You can set various different features.
+  * Firstly, "name =" - Add the weapon spawn name of a weapon you want a random chance of stocking in your black market.
+  * Second, "price =" - Set the price you want the gun to sell for in the black market.
+  * Third, "starting_stock =" - You can set how many of that gun stock. You can use math.random(#,#) to get a RANDOM amount, or change "math.random(#,#)" to a static number like "6" to get exactly 6 if that weapon is chosen.
