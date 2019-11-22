@@ -4,14 +4,18 @@
 
 ```Config.Refill_stock = true```
 * With this set to TRUE, Your stock will refill when server restart/script restart occurs.
+* Set this to FALSE to disable this whole module completely.
 
 `Config.Pistol_stock` `Config.Shotgun_stock` `Config.Smg_stock` `Config.Rifle_stock` `Config.Sniper_stock` `= math.random(#,#)`
-* Here you can choose the amount of guns to restock if Config.Refill_stock is enabled. You can either use `math.random(#,#)` to generate a random amount between the 2 numbers of your choosing, Or use a static number such as `6` by removing math.random and placing just a single number in its place.
+* Here you can choose the amount of guns to restock, if Config.Refill_stock is enabled.
+* You can either use `math.random(#,#)` to generate a random amount between the 2 numbers of your choosing
+* Or use a static number such as `6` by removing `math.random(#,#)` function and placing just a single number in its place.
 
 ### Restock Settings
 
 ```Config.Timed_restock = true```
-* If this is set to true, The weapons will be restocked at a time chosen by you in the next setting below!
+* If this is set to TRUE, The weapons will be restocked at a time chosen by you in the next setting below!
+* Set this to FALSE to disable this whole module completely.
 
 ```Config.Hour = 18```
 * What hour do you want the RESTOCKING to occur? (24 hour cycle. Ex. 18 = 6PM).
@@ -21,12 +25,13 @@
 
 ### Weapon Settings
 
-`Config.Cat_pistols = 3`
-`Config.Cat_rifles = 3`
-`Config.Cat_snipers = 3`
-`Config.Cat_shotgun = 3`
-`Config.Cat_smg = 3`
-* Here you can choose how many weapons are in each category to randomly choose from. (Be sure to make sure the Config.Weapon_restock below this has that many weapons in it)
+```Config.Cat_pistols = 3```
+```Config.Cat_rifles = 3```
+```Config.Cat_snipers = 3```
+```Config.Cat_shotgun = 3```
+```Config.Cat_smg = 3```
+* Here you can choose how many weapons are in each category to randomly choose from. 
+* (Be sure to make sure the Config.Weapon_restock below this has that many weapons in it)
 
 ```
 Config.Weapon_restock = {
