@@ -1,5 +1,12 @@
 # Restock & Weapon Settings
 
+### Refill Settings
+
+```Config.Refill_stock = true``` - With this set to TRUE, Your stock will refill when server restart/script restart occurs.
+
+`Config.Pistol_stock` `Config.Shotgun_stock` `Config.Smg_stock` `Config.Rifle_stock` `Config.Sniper_stock` `= math.random(#,#)`
+- Here you can choose the amount of guns to restock if Config.Refill_stock is enabled. You can either use `math.random(#,#)` to generate a random amount between the 2 numbers of your choosing, Or use a static number such as `6` by removing math.random and placing just a single number in its place.
+
 ### Restock Settings
 
 ```Config.Timed_restock = true``` - If this is set to true, The weapons will be restocked at a time chosen by you in the next setting below!
